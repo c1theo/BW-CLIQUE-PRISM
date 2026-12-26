@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-CLIQUE-PRISM or its verified Second DIMACS Maximum Clique certificates, please cite this software."
+title: "BW-CLIQUE-PRISM: Clean-Room Native C++20/OpenMP Bitset-Parallel Exact BBMC, O(1) miss_xor Lookahead, and 3-Phase Pullan PLS Across All 80 Official Second DIMACS Maximum Clique Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://github.com/c1theo/BW-CLIQUE-PRISM"

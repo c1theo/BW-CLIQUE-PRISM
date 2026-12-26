@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "edges": 55869,
+  "mode": "prism",
+  "seed": 202601,
+  "threads": 8,
+  "size": 21,
+  "exact_ub": 89,
+  "certified_opt": false,
+  "elapsed_sec": 5.0276,
+  "steps": 5137987,
+  "swaps": 3047732,
+  "lookahead_wins": 160032,
+  "bbmc_nodes": 92160,
+  "crossovers": 6926,
+  "clique": [14, 20, 45, 52, 62, 110, 120, 126, 215, 242, 286, 287, 291, 304, 327, 328, 335, 351, 352, 366, 368]
+}

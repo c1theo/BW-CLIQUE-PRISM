@@ -1,0 +1,229 @@
+{
+  "benchmark": "Second DIMACS Implementation Challenge Maximum Clique (all 80 canonical graphs)",
+  "total_graphs": 80,
+  "total_vertices": 50864,
+  "total_edges": 25065565,
+  "all_certs_verified": true,
+  "part_a_ablation": {
+    "total_runs": 640,
+    "paired_instances": 160,
+    "modes": {
+      "greedy_degree": {
+        "runs": 160,
+        "mean_size": 55.4375,
+        "total_clique_sum": 8870,
+        "mean_gap_pct": 5.3256,
+        "bks_hits": 86,
+        "bks_rate_pct": 53.75,
+        "certified_opt_runs": 0,
+        "mean_time_sec": 0.3765
+      },
+      "bitset_tabu_nocc": {
+        "runs": 160,
+        "mean_size": 58.9562,
+        "total_clique_sum": 9433,
+        "mean_gap_pct": 2.9797,
+        "bks_hits": 117,
+        "bks_rate_pct": 73.12,
+        "certified_opt_runs": 0,
+        "mean_time_sec": 0.3766
+      },
+      "bls_nomulti": {
+        "runs": 160,
+        "mean_size": 59.0375,
+        "total_clique_sum": 9446,
+        "mean_gap_pct": 3.394,
+        "bks_hits": 117,
+        "bks_rate_pct": 73.12,
+        "certified_opt_runs": 0,
+        "mean_time_sec": 0.3766
+      },
+      "prism": {
+        "runs": 160,
+        "mean_size": 59.4188,
+        "total_clique_sum": 9507,
+        "mean_gap_pct": 2.6742,
+        "bks_hits": 125,
+        "bks_rate_pct": 78.12,
+        "certified_opt_runs": 45,
+        "mean_time_sec": 0.3384
+      }
+    },
+    "wilcoxon_vs_baselines": {
+      "greedy_degree": {
+        "wins": 63,
+        "ties": 93,
+        "losses": 4,
+        "net_vertices_gained": 637,
+        "wilcoxon_stat": 2146.5,
+        "p_value": 9.287022978920369e-11
+      },
+      "bitset_tabu_nocc": {
+        "wins": 21,
+        "ties": 131,
+        "losses": 8,
+        "net_vertices_gained": 74,
+        "wilcoxon_stat": 338.0,
+        "p_value": 0.003911483645589397
+      },
+      "bls_nomulti": {
+        "wins": 17,
+        "ties": 137,
+        "losses": 6,
+        "net_vertices_gained": 61,
+        "wilcoxon_stat": 227.0,
+        "p_value": 0.003081808077087656
+      }
+    }
+  },
+  "part_b_push": {
+    "bks_hits": 77,
+    "bks_rate_pct": 96.25,
+    "beat_bks_count": 0,
+    "certified_opt_count": 31,
+    "certified_opt_pct": 38.75,
+    "total_clique_vertices": 4810,
+    "total_bks_vertices": 4816,
+    "mean_gap_pct": 0.0528,
+    "median_gap_pct": 0.0,
+    "mean_time_sec": 6.283,
+    "total_steps": 1758253640,
+    "total_swaps": 1029472322,
+    "total_lookahead_wins": 45621248,
+    "total_bbmc_nodes": 2196716,
+    "total_crossovers": 1459823,
+    "non_bks_graphs": [
+      {
+        "id": "C2000.9",
+        "n": 2000,
+        "size": 77,
+        "bks": 80,
+        "gap_pct": 3.75
+      },
+      {
+        "id": "MANN_a45",
+        "n": 1035,
+        "size": 344,
+        "bks": 345,
+        "gap_pct": 0.289855
+      },
+      {
+        "id": "MANN_a81",
+        "n": 3321,
+        "size": 1098,
+        "bks": 1100,
+        "gap_pct": 0.181818
+      }
+    ],
+    "by_family": {
+      "C": {
+        "count": 7,
+        "bks_hits": 6,
+        "certified_opt": 1,
+        "mean_gap_pct": 0.5357,
+        "sum_size": 314,
+        "sum_bks": 317,
+        "mean_time_sec": 12.561
+      },
+      "DSJC": {
+        "count": 2,
+        "bks_hits": 2,
+        "certified_opt": 0,
+        "mean_gap_pct": 0.0,
+        "sum_size": 28,
+        "sum_bks": 28,
+        "mean_time_sec": 7.511
+      },
+      "MANN": {
+        "count": 4,
+        "bks_hits": 2,
+        "certified_opt": 1,
+        "mean_gap_pct": 0.1179,
+        "sum_size": 1584,
+        "sum_bks": 1587,
+        "mean_time_sec": 10.016
+      },
+      "brock": {
+        "count": 12,
+        "bks_hits": 12,
+        "certified_opt": 3,
+        "mean_gap_pct": 0.0,
+        "sum_size": 283,
+        "sum_bks": 283,
+        "mean_time_sec": 10.254
+      },
+      "c-fat": {
+        "count": 7,
+        "bks_hits": 7,
+        "certified_opt": 7,
+        "mean_gap_pct": 0.0,
+        "sum_size": 324,
+        "sum_bks": 324,
+        "mean_time_sec": 0.007
+      },
+      "gen": {
+        "count": 5,
+        "bks_hits": 5,
+        "certified_opt": 0,
+        "mean_gap_pct": 0.0,
+        "sum_size": 294,
+        "sum_bks": 294,
+        "mean_time_sec": 4.022
+      },
+      "hamming": {
+        "count": 6,
+        "bks_hits": 6,
+        "certified_opt": 4,
+        "mean_gap_pct": 0.0,
+        "sum_size": 732,
+        "sum_bks": 732,
+        "mean_time_sec": 4.7
+      },
+      "johnson": {
+        "count": 4,
+        "bks_hits": 4,
+        "certified_opt": 2,
+        "mean_gap_pct": 0.0,
+        "sum_size": 42,
+        "sum_bks": 42,
+        "mean_time_sec": 1.891
+      },
+      "keller": {
+        "count": 3,
+        "bks_hits": 3,
+        "certified_opt": 1,
+        "mean_gap_pct": 0.0,
+        "sum_size": 97,
+        "sum_bks": 97,
+        "mean_time_sec": 8.688
+      },
+      "p_hat": {
+        "count": 15,
+        "bks_hits": 15,
+        "certified_opt": 2,
+        "mean_gap_pct": 0.0,
+        "sum_size": 576,
+        "sum_bks": 576,
+        "mean_time_sec": 8.648
+      },
+      "san": {
+        "count": 11,
+        "bks_hits": 11,
+        "certified_opt": 10,
+        "mean_gap_pct": 0.0,
+        "sum_size": 442,
+        "sum_bks": 442,
+        "mean_time_sec": 0.887
+      },
+      "sanr": {
+        "count": 4,
+        "bks_hits": 4,
+        "certified_opt": 0,
+        "mean_gap_pct": 0.0,
+        "sum_size": 94,
+        "sum_bks": 94,
+        "mean_time_sec": 3.78
+      }
+    }
+  }
+}
